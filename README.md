@@ -2,7 +2,7 @@
 
 Menu iniciar por categorias, feito para toque.
 
-Faz parte do **[Brisa OS](https://github.com/themaxalan-dot/brisa-os)**, sistema Linux leve e feito para toque para o
+Faz parte do **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, sistema Linux leve e feito para toque para o
 tablet Ainol Novo 7 (Allwinner A13). O desenvolvimento acontece no `brisa-os`; este repositório é uma cópia
 sincronizada a cada publicação, para quem quer estudar ou reaproveitar só este programa.
 
@@ -25,11 +25,11 @@ drivers e calibração do touch são deste tablet).
 | Botões | Liga, Volume −/+, Home (LRADC) |
 | Conectores | micro-USB OTG (também usado no modo FEL para gravação), microSD, carregador DC, fone |
 
-Detalhes, fotos da placa e o diário da engenharia reversa: [`docs/01-hardware.md`](https://github.com/themaxalan-dot/brisa-os/blob/main/docs/01-hardware.md).
+Detalhes, fotos da placa e o diário da engenharia reversa: [`docs/01-hardware.md`](https://github.com/Brisa-OS/brisa-os/blob/main/docs/01-hardware.md).
 
 ## Conteúdo
 
-- `src/`: código-fonte (C + cairo + Xlib, usando a biblioteca comum [brisa-base](https://github.com/themaxalan-dot/brisa-base));
+- `src/`: código-fonte (C + cairo + Xlib, usando a biblioteca comum [brisa-base](https://github.com/Brisa-OS/brisa-base));
 - `Config.in` e `*.mk`: pacote do Buildroot (BR2_EXTERNAL do `brisa-os`);
 - `raiz/` (quando existe): scripts que vão para o sistema com o mesmo caminho (ex.: `raiz/usr/bin/...`).
 
